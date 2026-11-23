@@ -1,4 +1,4 @@
-FROM australproject/alpine:3.23
+FROM australproject/alpine:3.24
 LABEL maintainer="Matthieu Beurel <matthieu@austral.dev>"
 
 # Init Docker (brotli is optional: the entrypoint enables it only when the module is installed)

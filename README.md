@@ -1,17 +1,17 @@
 # Austral Docker Nginx
 
 [![License](https://img.shields.io/github/license/austral-project/docker-nginx)](https://img.shields.io/github/license/austral-project/docker-nginx)
-[![Docker Image Version (tag latest semver)](https://img.shields.io/docker/v/australproject/nginx/1.28)](https://img.shields.io/docker/v/australproject/nginx/1.28)
+[![Docker Image Version (tag latest semver)](https://img.shields.io/docker/v/australproject/nginx/1.30)](https://img.shields.io/docker/v/australproject/nginx/1.30)
 [![Docker Automated build](https://img.shields.io/docker/automated/australproject/nginx)](https://img.shields.io/docker/automated/australproject/alpine)
 [![Docker Cloud Build Status](https://img.shields.io/docker/cloud/build/australproject/nginx)](https://img.shields.io/docker/cloud/build/australproject/nginx)
 [![Docker Image Size (latest semver)](https://img.shields.io/docker/image-size/australproject/nginx)](https://img.shields.io/docker/image-size/australproject/nginx)
 
-View repository for the base image Alpine 3.23 : [Docker Hub](https://hub.docker.com/r/australproject/alpine/) or [Gitub](https://github.com/austral-project/docker-alpine)
+View repository for the base image Alpine 3.24 : [Docker Hub](https://hub.docker.com/r/australproject/alpine/) or [Gitub](https://github.com/austral-project/docker-alpine)
 
 ## Versions
 
-* Alpine: 3.23
-* Nginx: 1.28
+* Alpine: 3.24
+* Nginx: 1.30
 * Brotli module: installed when available (enabled automatically)
 
 ## Modes
@@ -48,7 +48,7 @@ The image runs as root **or** as any UID/GID, for example with Docker Swarm:
 ```yaml
 services:
   nginx:
-    image: australproject/nginx:1.28
+    image: australproject/nginx:1.30
     user: "3001:3001"
     volumes:
       - /home/owner/websites/example.com:/home/www-data/website:ro
@@ -61,7 +61,7 @@ Listening on port 80 as non-root works on current Docker versions. If it fails w
 Quick test:
 
 ```bash
-docker run --rm -u 3001:3001 -e MODE=static -p 8080:80 australproject/nginx:1.28
+docker run --rm -u 3001:3001 -e MODE=static -p 8080:80 australproject/nginx:1.30
 curl -i http://127.0.0.1:8080/healthz
 ```
 

@@ -7,7 +7,7 @@
 set -euo pipefail
 
 IMAGE="australproject/nginx"
-TAG="1.28"
+TAG="1.30"
 PLATFORMS="linux/amd64,linux/arm64"
 BUILDER="multi"
 

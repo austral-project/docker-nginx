@@ -1,6 +1,10 @@
 Changelog
 =========
 
+### Version Nginx 1.30 (2026-11-23)
+* Update Alpine Version to 3.24
+* Update Nginx Version to 1.30
+
 ### Version Nginx 1.28 (2026-10-06)
 
 **Non-root support**
