@@ -79,7 +79,7 @@ curl -i http://127.0.0.1:8080/healthz
 | `FASTCGI_PASS` | `php:9900` | PHP-FPM address (`host` or `host:port`). Resolved at request time: nginx starts even if PHP is not up yet |
 | `FASTCGI_READ_TIMEOUT` | `300s` | PHP timeout (keep it equal to `FPM_REQUEST_TERMINATE_TIMEOUT`) |
 | `HTTPS` | `on` | Value of the PHP `HTTPS` variable: `on`, `off` or `auto` (from `X-Forwarded-Proto`) |
-| `CLIENT_MAX_BODY_SIZE` | `64M` | Maximum upload size (keep it aligned with `PHP_POST_MAX_SIZE`) |
+| `CLIENT_MAX_BODY_SIZE` | `528M` | Maximum request size (keep it equal to `PHP_POST_MAX_SIZE`) |
 | `CACHE_STATIC_MAX_AGE` | `3600` | Browser cache of static files, in seconds |
 | `CORS_ALLOW_ORIGIN` | `*` | `Access-Control-Allow-Origin` of static files. Empty to disable |
 | `X_FRAME_OPTIONS` | `DENY` | `X-Frame-Options` header. Empty to disable |
