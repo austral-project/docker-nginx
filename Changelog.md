@@ -1,6 +1,9 @@
 Changelog
 =========
 
+### Version Nginx 1.26 (2026-12-29)
+* Update `CLIENT_MAX_BODY_SIZE` default from 1G to 528M (512M files, aligned with `PHP_POST_MAX_SIZE` in the PHP image)
+
 ### Version Nginx 1.26 (2026-10-06)
 
 **Non-root support**
